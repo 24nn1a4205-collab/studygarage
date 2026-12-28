@@ -1,0 +1,384 @@
+{
+ "jobs": [
+  [
+   "SSC CGL",
+   "SSC",
+   18,
+   30,
+   "Degree",
+   "https://ssc.gov.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "General Awareness": [
+     "Polity",
+     "Geography"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ],
+  [
+   "Railway NTPC (Graduate)",
+   "Railway",
+   18,
+   33,
+   "Degree",
+   "https://www.rrbsecunderabad.gov.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "General Awareness": [
+     "Polity",
+     "Geography"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ],
+  [
+   "IBPS PO",
+   "Banking",
+   20,
+   30,
+   "Degree",
+   "https://www.ibps.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ],
+  [
+   "Telangana Police SI",
+   "Police",
+   21,
+   25,
+   "Degree",
+   "https://www.tgprb.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "General Awareness": [
+     "Polity",
+     "Geography"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ],
+  [
+   "UPSC Civil Services",
+   "UPSC",
+   21,
+   32,
+   "Degree",
+   "https://upsc.gov.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "General Awareness": [
+     "Polity",
+     "Geography"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ],
+  [
+   "TGPSC Group 2",
+   "State Government",
+   18,
+   44,
+   "Degree",
+   "https://www.tgpsc.gov.in",
+   {
+    "Quantitative Aptitude": [
+     "Percentages",
+     "Time and Work"
+    ],
+    "Reasoning": [
+     "Series",
+     "Coding"
+    ],
+    "General Awareness": [
+     "Polity",
+     "Geography"
+    ],
+    "English": [
+     "Grammar"
+    ]
+   }
+  ]
+ ],
+ "notes": [
+  [
+   "Artificial Intelligence",
+   "AI makes computers do tasks that need human-like thinking. Example: a chess program.",
+   "AI అంటే మనిషిలా ఆలోచించే పనులను కంప్యూటర్ చేయడం. ఉదాహరణ: చెస్ ప్రోగ్రామ్."
+  ],
+  [
+   "Machine Learning",
+   "ML learns patterns from data instead of fixed rules. Example: spam filtering.",
+   "మెషిన్ లెర్నింగ్ డేటా నుండి నమూనాలు నేర్చుకుంటుంది. ఉదాహరణ: స్పామ్ ఫిల్టర్."
+  ],
+  [
+   "Deep Learning",
+   "Deep learning uses neural networks with many layers. Example: speech recognition.",
+   "డీప్ లెర్నింగ్ అనేక పొరల న్యూరల్ నెట్‌వర్క్‌లను వాడుతుంది."
+  ],
+  [
+   "NLP",
+   "Natural Language Processing lets computers work with human language. Example: translation.",
+   "NLP అంటే కంప్యూటర్ మానవ భాషను అర్థం చేసుకోవడం. ఉదాహరణ: అనువాదం."
+  ],
+  [
+   "Computer Vision",
+   "Computer vision extracts meaning from images. Example: face detection.",
+   "కంప్యూటర్ విజన్ చిత్రాల నుండి సమాచారం గ్రహిస్తుంది."
+  ],
+  [
+   "Python",
+   "Python is a readable programming language. Example: print(sum([1, 2, 3])) prints 6.",
+   "పైథాన్ సులభంగా చదవగల ప్రోగ్రామింగ్ భాష."
+  ],
+  [
+   "Data Science",
+   "Data science cleans, analyses and visualises data to answer questions.",
+   "డేటా సైన్స్ డేటాను విశ్లేషించి ప్రశ్నలకు సమాధానం ఇస్తుంది."
+  ]
+ ],
+ "questions": [
+  [
+   "Quantitative Aptitude",
+   "Percentages",
+   "What is 20% of 250?",
+   [
+    "40",
+    "50",
+    "60",
+    "70"
+   ],
+   1,
+   "250 x 0.20 = 50."
+  ],
+  [
+   "Quantitative Aptitude",
+   "Percentages",
+   "A price rises from 80 to 100. Percent increase?",
+   [
+    "20",
+    "25",
+    "30",
+    "15"
+   ],
+   1,
+   "20/80 = 25%."
+  ],
+  [
+   "Quantitative Aptitude",
+   "Time and Work",
+   "A takes 10 days, B takes 15. Together?",
+   [
+    "5",
+    "6",
+    "8",
+    "12"
+   ],
+   1,
+   "1/10 + 1/15 = 1/6."
+  ],
+  [
+   "Reasoning",
+   "Series",
+   "2, 6, 12, 20, ?",
+   [
+    "28",
+    "30",
+    "32",
+    "36"
+   ],
+   1,
+   "Differences are 4, 6, 8, 10."
+  ],
+  [
+   "Reasoning",
+   "Coding",
+   "If CAT is DBU, DOG is?",
+   [
+    "EPH",
+    "EPG",
+    "FPH",
+    "DPH"
+   ],
+   0,
+   "Each letter moves forward by one."
+  ],
+  [
+   "General Awareness",
+   "Polity",
+   "Which Article abolishes untouchability?",
+   [
+    "14",
+    "17",
+    "19",
+    "21"
+   ],
+   1,
+   "Article 17."
+  ],
+  [
+   "General Awareness",
+   "Geography",
+   "Which river flows through Hyderabad?",
+   [
+    "Krishna",
+    "Musi",
+    "Godavari",
+    "Penna"
+   ],
+   1,
+   "The Musi."
+  ],
+  [
+   "English",
+   "Grammar",
+   "She ___ to college daily.",
+   [
+    "go",
+    "goes",
+    "going",
+    "gone"
+   ],
+   1,
+   "Singular subject takes goes."
+  ],
+  [
+   "AI",
+   "Basics",
+   "Which search uses a heuristic?",
+   [
+    "BFS",
+    "A*",
+    "DFS",
+    "Linear"
+   ],
+   1,
+   "A* uses cost plus heuristic."
+  ],
+  [
+   "Machine Learning",
+   "Basics",
+   "Which task is supervised?",
+   [
+    "Clustering",
+    "Classification",
+    "PCA",
+    "Association"
+   ],
+   1,
+   "It learns from labels."
+  ],
+  [
+   "Deep Learning",
+   "Basics",
+   "Which is an activation function?",
+   [
+    "ReLU",
+    "SGD",
+    "Dropout",
+    "Epoch"
+   ],
+   0,
+   "ReLU adds non-linearity."
+  ],
+  [
+   "NLP",
+   "Basics",
+   "What does IDF down-weight?",
+   [
+    "Rare words",
+    "Common words",
+    "Numbers",
+    "Names"
+   ],
+   1,
+   "Words in many documents score lower."
+  ],
+  [
+   "Computer Vision",
+   "Basics",
+   "Which network suits images?",
+   [
+    "CNN",
+    "KNN",
+    "Apriori",
+    "ARIMA"
+   ],
+   0,
+   "Convolutions capture spatial patterns."
+  ],
+  [
+   "Python",
+   "Basics",
+   "Which type is immutable?",
+   [
+    "list",
+    "dict",
+    "tuple",
+    "set"
+   ],
+   2,
+   "Tuples cannot be changed."
+  ],
+  [
+   "Data Science",
+   "Basics",
+   "Which measure resists outliers?",
+   [
+    "Mean",
+    "Median",
+    "Range",
+    "Variance"
+   ],
+   1,
+   "The median depends on order."
+  ]
+ ]
+}
